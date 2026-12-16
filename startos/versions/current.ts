@@ -1,18 +1,18 @@
 import { VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.5.1:0',
+  version: '0.6.2:0',
   releaseNotes: {
     en_US:
-      'Update Maple Proxy to 0.5.1. Streaming responses tolerate longer pauses from the provider. Requires StartOS 0.4.2 or later.',
+      'Update Maple Proxy to 0.6.2. Custom backends must support V3 sessions. Requires StartOS 0.4.3 or later.',
     es_ES:
-      'Actualiza Maple Proxy a 0.5.1. Las respuestas en streaming toleran pausas más largas del proveedor. Requiere StartOS 0.4.2 o posterior.',
+      'Actualiza Maple Proxy a 0.6.2. Los servidores personalizados deben admitir sesiones V3. Requiere StartOS 0.4.3 o posterior.',
     de_DE:
-      'Aktualisiert Maple Proxy auf 0.5.1. Streaming-Antworten unterstützen längere Pausen beim Anbieter. Erfordert StartOS 0.4.2 oder neuer.',
+      'Aktualisiert Maple Proxy auf 0.6.2. Eigene Backend-Server müssen V3-Sitzungen unterstützen. Erfordert StartOS 0.4.3 oder neuer.',
     pl_PL:
-      'Aktualizacja Maple Proxy do 0.5.1. Odpowiedzi strumieniowe tolerują dłuższe przerwy po stronie dostawcy. Wymaga StartOS 0.4.2 lub nowszego.',
+      'Aktualizacja Maple Proxy do wersji 0.6.2. Własne serwery muszą obsługiwać sesje V3. Wymaga StartOS 0.4.3 lub nowszego.',
     fr_FR:
-      'Mise à jour de Maple Proxy vers 0.5.1. Les réponses en streaming tolèrent des pauses plus longues du fournisseur. Nécessite StartOS 0.4.2 ou ultérieur.',
+      'Mise à jour de Maple Proxy vers la version 0.6.2. Les serveurs personnalisés doivent prendre en charge les sessions V3. Nécessite StartOS 0.4.3 ou une version ultérieure.',
   },
   migrations: {
     up: async ({ effects }) => {},
