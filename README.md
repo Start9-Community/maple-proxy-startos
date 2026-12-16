@@ -122,9 +122,9 @@ Sets the backend URL and the API key.
 - **Repeat safety:** idempotent, and pre-filled with the current values. Clearing the key field removes it, which switches the proxy to requiring callers to supply their own.
 - **Runnable at any status**, including stopped.
 
-Keep the default backend URL unless you run your own enclave. Maple Proxy 0.6.2 requires the backend to support `POST /v3/session`. A V2-only backend can pass both local health checks and still fail the first request.
+Keep the default backend URL unless you run your own enclave. The proxy requires the backend to support `POST /v3/session`. A V2-only backend can pass both local health checks and still fail the first request.
 
-For diagnostics, keep API keys out of command output. The 0.6.2 binary can print the value of `MAPLE_API_KEY` in `--help` when the variable is set in that process. Check the version with `maple-proxy --version`.
+For diagnostics, keep API keys out of command output. `maple-proxy --help` can print the value of `MAPLE_API_KEY` when the variable is set in that process. Check the version with `maple-proxy --version`.
 
 ## Tasks
 
