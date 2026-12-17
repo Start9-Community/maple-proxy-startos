@@ -16,7 +16,7 @@ Your API key and backend URL are stored on the package's data volume and survive
 ## Getting set up
 
 1. Open Maple Proxy's **Actions** tab and run **Configure**.
-2. Leave **Backend URL** at its default (`https://enclave.trymaple.ai`) unless you operate your own Maple/OpenSecret backend.
+2. Leave **Backend URL** at its default (`https://enclave.trymaple.ai`) unless you run your own backend, which must support V3 sessions.
 3. Optionally paste your Maple **API Key**. You can leave this empty if you want each client to supply its own key via the `Authorization` header.
 4. Start the service. The Web UI and API interfaces become reachable from the **Dashboard** tab.
 
@@ -24,7 +24,7 @@ Your API key and backend URL are stored on the package's data volume and survive
 
 ### Web UI
 
-Open the **Web UI** interface from the Dashboard to chat through your local Maple instance. It uses the API key and backend you configured.
+Open the **Web UI** interface from the Dashboard to chat through your local Maple instance. If you left the key blank in **Configure**, enter your own key in the Web UI.
 
 ### API
 
